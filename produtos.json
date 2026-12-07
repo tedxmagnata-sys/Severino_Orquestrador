@@ -158,5 +158,41 @@
       "link": "https://pay.kiwify.com.br/x4x75TZ",
       "mensagem": "Boa, {nome}! Garanta o seu guia Monte Seu Severino:\n👉 {link}\n\nEm poucas horas voce tem seu agente IA no ar, atendendo 24h."
     }
+  },
+  "aave-trader": {
+    "id": "aave-trader",
+    "slug": "aave-trader",
+    "nome": "Aave Trader Assistant",
+    "url": "https://app.aave-trader.severinobot.com/",
+    "subdominio": "app.aave-trader.severinobot.com",
+    "caminho": "/root/severino/produtos/aave-trader/",
+    "porta": 3342,
+    "pm2": "produto-aave-trader",
+    "status": "ativo",
+    "plano": {
+      "preco": 0,
+      "moeda": "BRL",
+      "periodo": "mensal",
+      "trialDias": 7,
+      "status": "gratuito"
+    },
+    "checkout": "gratuito",
+    "checkoutUrl": "https://app.aave-trader.severinobot.com/oferta",
+    "canal": "telegram",
+    "persona": "Trader de cripto que quer gerenciar posições Aave com health factor e sinais de trading.",
+    "argumentos": [
+      "Análise de health factor em tempo real",
+      "Simulação de empréstimo, rebuy e repagamento",
+      "Sinais de trading via JEV Agent",
+      "Alertas no Telegram",
+      "Reserva USDC com yield automático"
+    ],
+    "ativacao": {
+      "tipo": "trial",
+      "endpoint": "http://127.0.0.1:3342/api/trial",
+      "linkTemplate": "https://app.aave-trader.severinobot.com/?code={code}",
+      "mensagem": "🎉 Acesso grátis liberado, {nome}!\\n\\nSeu código: <b>{code}</b>\\n👉 {link}\\n\\nAproveite 7 dias VIP do Aave Trader Assistant. Qualquer dúvida, me chama!"
+    },
+    "posicao": "micro-saas (análise Aave + sinais de trader)"
   }
 }
